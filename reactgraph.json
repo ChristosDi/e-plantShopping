@@ -1,0 +1,376 @@
+{
+  "projectType": "react",
+  "pages": [
+    {
+      "id": "page:src/app-jsx",
+      "name": "App",
+      "filePath": "src/App.jsx",
+      "type": "page"
+    }
+  ],
+  "components": [
+    {
+      "id": "component:src/components/aboutus/aboutus-jsx",
+      "name": "AboutUs",
+      "filePath": "src/components/AboutUs/AboutUs.jsx",
+      "type": "component",
+      "props": [],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/cart/cartitem/cartitem-jsx",
+      "name": "CartItem",
+      "filePath": "src/components/Cart/CartItem/CartItem.jsx",
+      "type": "component",
+      "props": [
+        {
+          "name": "item",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onIncrement",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onDecrement",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onRemove",
+          "type": "unknown",
+          "required": true
+        }
+      ],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/cart/cartitems/cartitems-jsx",
+      "name": "CartItems",
+      "filePath": "src/components/Cart/CartItems/CartItems.jsx",
+      "type": "component",
+      "props": [
+        {
+          "name": "onContinueShopping",
+          "type": "unknown",
+          "required": true
+        }
+      ],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/categorysection/categorysection-jsx",
+      "name": "CategorySection",
+      "filePath": "src/components/CategorySection/CategorySection.jsx",
+      "type": "component",
+      "props": [
+        {
+          "name": "category",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "plants",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "isInCart",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onAddToCart",
+          "type": "unknown",
+          "required": true
+        }
+      ],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/landingpage/landingpage-jsx",
+      "name": "LandingPage",
+      "filePath": "src/components/LandingPage/LandingPage.jsx",
+      "type": "component",
+      "props": [
+        {
+          "name": "onGetStarted",
+          "type": "unknown",
+          "required": true
+        }
+      ],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/navbar/navbar-jsx",
+      "name": "NavBar",
+      "filePath": "src/components/NavBar/NavBar.jsx",
+      "type": "component",
+      "props": [
+        {
+          "name": "onShowPlants",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onShowCart",
+          "type": "unknown",
+          "required": true
+        }
+      ],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/productcard/productcard-jsx",
+      "name": "ProductCard",
+      "filePath": "src/components/ProductCard/ProductCard.jsx",
+      "type": "component",
+      "props": [
+        {
+          "name": "plant",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "inCart",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onAddToCart",
+          "type": "unknown",
+          "required": true
+        }
+      ],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    },
+    {
+      "id": "component:src/components/productlist/productlist-jsx",
+      "name": "ProductList",
+      "filePath": "src/components/ProductList/ProductList.jsx",
+      "type": "component",
+      "props": [],
+      "isShared": false,
+      "usedInPages": [
+        "page:src/app-jsx"
+      ],
+      "usageCount": 1,
+      "shouldMoveToShared": false,
+      "isUnused": false,
+      "hasCircularDependency": false,
+      "hasPropDrilling": false
+    }
+  ],
+  "hooks": [],
+  "apis": [
+    {
+      "id": "api:get-plants-json",
+      "type": "api",
+      "endpoint": "${import.meta.env.BASE_URL}plants.json",
+      "method": "GET"
+    }
+  ],
+  "edges": [
+    {
+      "id": "page:src/app-jsx->component:src/components/landingpage/landingpage-jsx",
+      "source": "page:src/app-jsx",
+      "target": "component:src/components/landingpage/landingpage-jsx",
+      "relationshipType": "renders",
+      "props": [
+        {
+          "name": "onGetStarted",
+          "type": "unknown",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "page:src/app-jsx->component:src/components/productlist/productlist-jsx",
+      "source": "page:src/app-jsx",
+      "target": "component:src/components/productlist/productlist-jsx",
+      "relationshipType": "renders",
+      "props": []
+    },
+    {
+      "id": "component:src/components/cart/cartitems/cartitems-jsx->component:src/components/cart/cartitem/cartitem-jsx",
+      "source": "component:src/components/cart/cartitems/cartitems-jsx",
+      "target": "component:src/components/cart/cartitem/cartitem-jsx",
+      "relationshipType": "renders",
+      "props": [
+        {
+          "name": "item",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onIncrement",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onDecrement",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onRemove",
+          "type": "unknown",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "component:src/components/categorysection/categorysection-jsx->component:src/components/productcard/productcard-jsx",
+      "source": "component:src/components/categorysection/categorysection-jsx",
+      "target": "component:src/components/productcard/productcard-jsx",
+      "relationshipType": "renders",
+      "props": [
+        {
+          "name": "plant",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "inCart",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onAddToCart",
+          "type": "unknown",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "component:src/components/landingpage/landingpage-jsx->component:src/components/aboutus/aboutus-jsx",
+      "source": "component:src/components/landingpage/landingpage-jsx",
+      "target": "component:src/components/aboutus/aboutus-jsx",
+      "relationshipType": "renders",
+      "props": []
+    },
+    {
+      "id": "component:src/components/productlist/productlist-jsx->component:src/components/cart/cartitems/cartitems-jsx",
+      "source": "component:src/components/productlist/productlist-jsx",
+      "target": "component:src/components/cart/cartitems/cartitems-jsx",
+      "relationshipType": "renders",
+      "props": [
+        {
+          "name": "onContinueShopping",
+          "type": "unknown",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "component:src/components/productlist/productlist-jsx->component:src/components/categorysection/categorysection-jsx",
+      "source": "component:src/components/productlist/productlist-jsx",
+      "target": "component:src/components/categorysection/categorysection-jsx",
+      "relationshipType": "renders",
+      "props": [
+        {
+          "name": "category",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "plants",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "isInCart",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onAddToCart",
+          "type": "unknown",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "component:src/components/productlist/productlist-jsx->component:src/components/navbar/navbar-jsx",
+      "source": "component:src/components/productlist/productlist-jsx",
+      "target": "component:src/components/navbar/navbar-jsx",
+      "relationshipType": "renders",
+      "props": [
+        {
+          "name": "onShowPlants",
+          "type": "unknown",
+          "required": true
+        },
+        {
+          "name": "onShowCart",
+          "type": "unknown",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "component:src/components/productlist/productlist-jsx->api:get-plants-json",
+      "source": "component:src/components/productlist/productlist-jsx",
+      "target": "api:get-plants-json",
+      "relationshipType": "calls"
+    }
+  ]
+}
